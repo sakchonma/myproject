@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const CommentCreateSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CommentLikeSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CommentDisLikeSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CommentReportSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CommentListSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CommentCreate: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CommentLike: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CommentDisLike: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CommentReport: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CommentList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CommentCreateSchema, CommentCreate, CommentLikeSchema, CommentLike, CommentDisLikeSchema, CommentDisLike, CommentReportSchema, CommentReport, CommentListSchema, CommentList };

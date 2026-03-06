@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const AddHighlightSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const AddHighlight: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const RemoveHighlightSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const RemoveHighlight: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SwapHighlightSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const SwapHighlight: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListHighlightSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListHighlight: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { AddHighlightSchema, AddHighlight, RemoveHighlightSchema, RemoveHighlight, SwapHighlightSchema, SwapHighlight, ListHighlightSchema, ListHighlight, };

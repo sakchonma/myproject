@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListRewardSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListReward: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const WithdrawRewardSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const WithdrawReward: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListHistorySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListHistory: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailHistorySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailHistory: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListRewardSchema, ListReward, WithdrawRewardSchema, WithdrawReward, ListHistorySchema, ListHistory, DetailHistorySchema, DetailHistory };

@@ -1,0 +1,14 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateIcoTeamAndAdvisorTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateIcoTeamAndAdvisorTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateIcoTeamAndAdvisorTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateIcoTeamAndAdvisorTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteIcoTeamAndAdvisorTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteIcoTeamAndAdvisorTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailIcoTeamAndAdvisorTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailIcoTeamAndAdvisorTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListIcoTeamAndAdvisorTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListIcoTeamAndAdvisorTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateStatusIcoTeamAndAdvisorTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateStatusIcoTeamAndAdvisorTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateIcoTeamAndAdvisorTempSchema, CreateIcoTeamAndAdvisorTemp, UpdateIcoTeamAndAdvisorTempSchema, UpdateIcoTeamAndAdvisorTemp, DeleteIcoTeamAndAdvisorTempSchema, DeleteIcoTeamAndAdvisorTemp, DetailIcoTeamAndAdvisorTempSchema, DetailIcoTeamAndAdvisorTemp, ListIcoTeamAndAdvisorTempSchema, ListIcoTeamAndAdvisorTemp, UpdateStatusIcoTeamAndAdvisorTempSchema, UpdateStatusIcoTeamAndAdvisorTemp };

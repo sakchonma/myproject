@@ -1,0 +1,16 @@
+import { NextFunction, Request, Response } from "express";
+declare const UpdateMarketPlaceSellSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateMarketPlaceSell: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListSellMarketPlaceSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListSellMarketPlace: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CancelMarketPlaceSellSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CancelMarketPlaceSell: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CreateMarketPlaceSellSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateMarketPlaceSell: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailMarketPlaceSellAgain: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceSellExpireSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceSellExpire: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceSellErrorSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceSellError: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailMarketPlaceSellError: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { UpdateMarketPlaceSellSchema, UpdateMarketPlaceSell, ListSellMarketPlaceSchema, ListSellMarketPlace, CancelMarketPlaceSellSchema, CancelMarketPlaceSell, CreateMarketPlaceSellSchema, CreateMarketPlaceSell, DetailMarketPlaceSellAgain, ListMarketPlaceSellExpireSchema, ListMarketPlaceSellExpire, ListMarketPlaceSellErrorSchema, ListMarketPlaceSellError, DetailMarketPlaceSellError };

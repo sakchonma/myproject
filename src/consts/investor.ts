@@ -1,0 +1,7 @@
+export const OWNERAPPROVE = ["Writing", "Pending", "Reject", "Approve"]
+export const STATUS_PROVIDER = ["Pending", "Reject", "Approve"]
+export const SOCIALTYPE = ["Twitter", "Telegram", "WebSite", "Discord"]
+export const ROLE = ["Investors", "Owner"]
+export const TYPE_LIST = ["allProvide", "provideByInvestor", "provideByOwner", "providePinned", "provideByTeam"]
+export const EVENT_FILTER = ["All", "onGoing", "Done",]
+export const STATUS_PROVIDER_FILTER = ["Pending", "Reject", "Approve", "All"]

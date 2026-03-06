@@ -1,0 +1,11 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreatePermissionFeatureSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreatePermissionFeature: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdatePermissionFeatureSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdatePermissionFeature: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeletePermissionFeature: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetPermissionFeatureSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const GetPermissionFeature: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SetActivePermissionFeatureSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const SetActivePermissionFeature: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreatePermissionFeatureSchema, CreatePermissionFeature, UpdatePermissionFeatureSchema, UpdatePermissionFeature, DeletePermissionFeature, GetPermissionFeatureSchema, GetPermissionFeature, SetActivePermissionFeatureSchema, SetActivePermissionFeature };

@@ -1,0 +1,18 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateAgreementSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateAgreement: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const AcceptAgreementSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const AcceptAgreement: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CancelAgreementSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CancelAgreement: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListAgreementSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListAgreement: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailAgreemnetConsideration: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListCollateralSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListConditionSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListCondition: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const RejectAgreementSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const RejectAgreement: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateAgreementSchema, CreateAgreement, AcceptAgreementSchema, AcceptAgreement, CancelAgreementSchema, CancelAgreement, ListAgreementSchema, ListAgreement, DetailAgreemnetConsideration, ListCollateralSchema, ListCollateral, DetailCollateral, ListConditionSchema, ListCondition, RejectAgreementSchema, RejectAgreement };

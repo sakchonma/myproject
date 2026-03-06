@@ -1,0 +1,13 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DepositStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DepositStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailMyStakedUPOSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailMyStakedUPO: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMyStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMyStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const WithdrawMystakedUPOSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const WithdrawMystakedUPO: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetCountMystaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListStakedSchema, ListStaked, DepositStakedSchema, DepositStaked, DetailMyStakedUPOSchema, DetailMyStakedUPO, ListMyStakedSchema, ListMyStaked, WithdrawMystakedUPOSchema, WithdrawMystakedUPO, GetCountMystaked };

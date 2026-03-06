@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListArticleSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListArticle: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ApproveArticleSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ApproveArticle: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateArticleSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateArticle: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ArticleSwapSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ArticleSwap: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListArticleSchema, ListArticle, ApproveArticleSchema, ApproveArticle, UpdateArticleSchema, UpdateArticle, ArticleSwapSchema, ArticleSwap };

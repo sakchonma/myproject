@@ -1,0 +1,15 @@
+import { NextFunction, Request, Response } from "express";
+declare const RegisterOpenApiSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const RegisterOpenApi: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SendMailVerifyCodeOpenApi: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailRegisterKeySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailRegisterKey: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const RegenerateKeySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const RegenerateKey: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SendMailVerifyCodeRegenerateOpenApi: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetFeatures: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GenerateKeySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const GenerateKey: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateKeySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateKey: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { RegisterOpenApiSchema, RegisterOpenApi, SendMailVerifyCodeOpenApi, DetailRegisterKeySchema, DetailRegisterKey, RegenerateKeySchema, RegenerateKey, SendMailVerifyCodeRegenerateOpenApi, GetFeatures, GenerateKeySchema, GenerateKey, UpdateKeySchema, UpdateKey };

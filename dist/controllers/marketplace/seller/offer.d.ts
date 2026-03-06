@@ -1,0 +1,13 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListMarketPlaceOfferReceivedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceOfferReceived: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceOfferSendSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceOfferSend: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceOfferCompletedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceOfferCompleted: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailMarketPlaceOffer: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CreateCounterMarketPlaceOfferSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateCounterMarketPlaceOffer: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const AcceptMarketPlaceOfferSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const AcceptMarketPlaceOffer: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListMarketPlaceOfferReceivedSchema, ListMarketPlaceOfferReceived, ListMarketPlaceOfferSendSchema, ListMarketPlaceOfferSend, ListMarketPlaceOfferCompletedSchema, ListMarketPlaceOfferCompleted, DetailMarketPlaceOffer, CreateCounterMarketPlaceOfferSchema, CreateCounterMarketPlaceOffer, AcceptMarketPlaceOfferSchema, AcceptMarketPlaceOffer };

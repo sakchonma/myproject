@@ -1,0 +1,9 @@
+export const SC_STATUS = ["Success", "Pending", "Error"]
+export const CREATE_BOX_FUNC = "createBox"
+export const GENKEY_FEE = 0
+export const MIN_PROBABILITY = 0.00000001
+export const SC_STATUS_FILTER = ["Pending", "Success", "Error", "All"]
+export const EVENT_TYPE = ["all", "deposit", "withdrawn"]
+export const MATIC_CONVERT = 1000000000000000000
+export const TYPE_ACTION = ["sync", "fetch"]
+export const CURRENCY = ["MATIC"]

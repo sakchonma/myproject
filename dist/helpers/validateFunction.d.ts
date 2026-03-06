@@ -1,0 +1,12 @@
+export declare const checkSpecialCharacter: (requestString: String) => Promise<string>;
+export declare const checkSpecialCharacterProject: (requestString: String) => Promise<string>;
+export declare const checkSpecialCharacterToken: (requestString: String) => Promise<string>;
+export declare const checkSpecialCharacterForComment: (requestString: String) => Promise<string>;
+export declare const checkSpecialCharacterMail: (requestString: String) => Promise<string>;
+export declare const checkUrlImage: (url: string) => Promise<void>;
+export declare const checkSizeImage: (size: string) => Promise<void>;
+export declare const checkLinkUrl: (link: string) => Promise<void>;
+export declare const checkStartAt: (startAt: any) => Promise<void>;
+export declare const checkContacts: (contacts: any[]) => Promise<void>;
+export declare const sanitizeString: (input: string) => Promise<string>;
+export declare const checkPageLimit: (results: any, limit: number, page: number) => any;

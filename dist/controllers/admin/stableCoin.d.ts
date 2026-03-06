@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateStableCoinSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateStableCoin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateStableCoinSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateStableCoin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListStableCoinSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListStableCoin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteStableCoin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const AddStableCoin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateStatusStableCoinSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateStatusStableCoin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateStableCoinSchema, CreateStableCoin, UpdateStableCoinSchema, UpdateStableCoin, ListStableCoinSchema, ListStableCoin, DeleteStableCoin, AddStableCoin, UpdateStatusStableCoinSchema, UpdateStatusStableCoin };

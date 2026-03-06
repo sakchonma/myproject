@@ -1,0 +1,13 @@
+import { NextFunction, Request, Response } from "express";
+declare const DetailProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ApproveProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ApproveProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListUnverifyExchange: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const FetchFromCoinMarketCapSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const FetchFromCoinMarketCap: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const FetchDataFromUAT: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { DetailProject, ListProjectSchema, ListProject, ApproveProjectSchema, ApproveProject, ListUnverifyExchange, UpdateProjectSchema, UpdateProject, FetchFromCoinMarketCap, FetchFromCoinMarketCapSchema, FetchDataFromUAT };

@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateChainListSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateChainList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateChainListSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateChainList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListChainListSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListChainList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteChainList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetChainList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateChainListSchema, CreateChainList, UpdateChainListSchema, UpdateChainList, ListChainListSchema, ListChainList, DeleteChainList, GetChainList };

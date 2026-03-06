@@ -1,0 +1,13 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateInvestorProviderSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateInvestorProvider: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateInvestorProviderSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateInvestorProvider: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListInvestorProviderSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListInvestorProvider: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailInvestorProviderSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailInvestorProvider: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListAllInvestorProviderEventByProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListAllInvestorProviderEventByProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListInvestorProviderByKey: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateInvestorProviderSchema, CreateInvestorProvider, UpdateInvestorProviderSchema, UpdateInvestorProvider, ListInvestorProviderSchema, ListInvestorProvider, DetailInvestorProviderSchema, DetailInvestorProvider, ListAllInvestorProviderEventByProjectSchema, ListAllInvestorProviderEventByProject, ListInvestorProviderByKey, };

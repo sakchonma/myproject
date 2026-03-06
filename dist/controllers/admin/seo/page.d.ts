@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateSeoPageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateSeoPage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateSeoPageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateSeoPage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteSeoPage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ActiveSeoPageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ActiveSeoPage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListSeoPageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListSeoPage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListAllSeoPage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateSeoPageSchema, CreateSeoPage, UpdateSeoPageSchema, UpdateSeoPage, DeleteSeoPage, ActiveSeoPageSchema, ActiveSeoPage, ListSeoPageSchema, ListSeoPage, ListAllSeoPage };

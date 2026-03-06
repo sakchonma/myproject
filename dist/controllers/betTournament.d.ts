@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListBetTourSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListBetTour: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ChooseTeamSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ChooseTeam: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListRewardBetSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListRewardBet: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetDetailTournamentSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const GetDetailTournament: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ChooseTeamSchema, ChooseTeam, ListBetTourSchema, ListBetTour, ListRewardBetSchema, ListRewardBet, GetDetailTournamentSchema, GetDetailTournament };

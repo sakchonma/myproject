@@ -1,0 +1,18 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListMarketplacePurchaseOrderSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketplacePurchaseOrder: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CreateMarketplacePurchaseSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateMarketplacePurchase: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListPopularMarketplacePurchaseItemSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListPopularMarketplacePurchaseItem: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketplacePurchaseRecentlySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketplacePurchaseRecently: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMyOrderMarketplacePurchaseItemSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMyOrderMarketplacePurchaseItem: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketplacePurchaseCompleteSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketplacePurchaseComplete: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailCompleteMarketplacePurchaseSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailCompleteMarketplacePurchase: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailOwnerMarketplacePurchaseItemSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailOwnerMarketplacePurchaseItem: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListMarketplacePurchaseOrderSchema, ListMarketplacePurchaseOrder, CreateMarketplacePurchaseSchema, CreateMarketplacePurchase, ListPopularMarketplacePurchaseItemSchema, ListPopularMarketplacePurchaseItem, ListMarketplacePurchaseRecentlySchema, ListMarketplacePurchaseRecently, ListMyOrderMarketplacePurchaseItemSchema, ListMyOrderMarketplacePurchaseItem, ListMarketplacePurchaseCompleteSchema, ListMarketplacePurchaseComplete, DetailCompleteMarketplacePurchaseSchema, DetailCompleteMarketplacePurchase, DetailOwnerMarketplacePurchaseItemSchema, DetailOwnerMarketplacePurchaseItem, };

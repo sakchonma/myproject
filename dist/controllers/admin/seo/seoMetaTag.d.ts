@@ -1,0 +1,14 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateSeoMetaTagSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateSeoMetaTag: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateSeoMetaTagSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateSeoMetaTag: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListSeoMetaTagSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListSeoMetaTag: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteSeoMetaTagSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteSeoMetaTag: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailSeoMetaTagSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailSeoMetaTag: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GeneratePageAndSeoMetaTagSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const GeneratePageAndSeoMetaTag: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateSeoMetaTagSchema, CreateSeoMetaTag, UpdateSeoMetaTagSchema, UpdateSeoMetaTag, ListSeoMetaTagSchema, ListSeoMetaTag, DeleteSeoMetaTagSchema, DeleteSeoMetaTag, DetailSeoMetaTagSchema, DetailSeoMetaTag, GeneratePageAndSeoMetaTagSchema, GeneratePageAndSeoMetaTag };

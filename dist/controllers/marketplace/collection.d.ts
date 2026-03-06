@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListOwnerMarketplaceCollectionSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListOwnerMarketplaceCollection: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailMarketplaceCollection: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateMarketplaceCollectionSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateMarketplaceCollection: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListItemCollectionSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListItemCollection: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketplaceCollection: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListOwnerMarketplaceCollectionSchema, ListOwnerMarketplaceCollection, DetailMarketplaceCollection, UpdateMarketplaceCollectionSchema, UpdateMarketplaceCollection, ListItemCollectionSchema, ListItemCollection, ListMarketplaceCollection };

@@ -1,0 +1,15 @@
+import { NextFunction, Request, Response } from "express";
+declare const UpdateStatusBlogSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateStatusBlog: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailBlogTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListBlogTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListBlogTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateBlogTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateBlogTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteBlogTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteBlogTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const BanBlogTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const BanBlogTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const HighlightBlogTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const HighlightBlogTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { UpdateStatusBlogSchema, UpdateStatusBlog, DetailBlogTemp, ListBlogTempSchema, ListBlogTemp, UpdateBlogTempSchema, UpdateBlogTemp, DeleteBlogTempSchema, DeleteBlogTemp, BanBlogTempSchema, BanBlogTemp, HighlightBlogTempSchema, HighlightBlogTemp };

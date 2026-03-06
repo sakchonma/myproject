@@ -1,0 +1,15 @@
+export declare const CAL_VOTE = "calcultate-vote";
+export declare const CAL_REWARD = "calcultate-reward";
+export declare const CAL_RATING = "calcultate-rating";
+export declare const CLOSE_BANNER = "close-banner";
+export declare const MARKETING_SUMMARY = "marketing-summarize";
+export declare const UPDATE_REWARD = "update-reward";
+export declare const FETCH_TWITTER = "fetch-twitter";
+export declare const FETCH_PROJECT_PRICE = "fetch-project-price";
+export declare const FETCH_GOOGLE = "fetch-google";
+export declare const OFFICIAL_SUMMARY = "official-summary";
+export declare const UPDATE_TRANSACTIONTOKEN = "update-transactiontoken";
+export declare const FETCH_PAGE_SPEED = "fetch-page-speed";
+export declare const PRODUCT_SUMMARY = "product-summary";
+export declare const CAL_RANK = "calcultate-rank";
+export declare const CHECK_BLOG_REWARD = "check-blog-reward";

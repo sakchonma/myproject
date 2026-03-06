@@ -1,0 +1,1 @@
+export const DELAY_SEND_MAIL = 60000 // 1 minutes

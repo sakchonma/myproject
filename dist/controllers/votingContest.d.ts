@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const AddProjectVotingContestSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const AddProjectVotingContest: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteProjectVotingContestSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteProjectVotingContest: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const VotingContestListSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const VotingContestList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const VotingContestListByProjectIdSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const VotingContestListByProjectId: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const VotingContestByAddressSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const VotingContestByAddress: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { AddProjectVotingContestSchema, AddProjectVotingContest, DeleteProjectVotingContestSchema, DeleteProjectVotingContest, VotingContestList, VotingContestListSchema, VotingContestListByProjectId, VotingContestListByProjectIdSchema, VotingContestByAddressSchema, VotingContestByAddress };

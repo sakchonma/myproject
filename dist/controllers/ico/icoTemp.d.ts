@@ -1,0 +1,16 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateIcoTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateIcoTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateIcoTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateIcoTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailIcoTempOwnerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailIcoTempOwner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListIcoTempOwnerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListIcoTempOwner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateStatusApproveIcoTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateStatusApproveIcoTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateSwapTokenSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateSwapToken: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdatePublishIcoSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdatePublishIco: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateIcoTempSchema, CreateIcoTemp, UpdateIcoTempSchema, UpdateIcoTemp, DetailIcoTempOwnerSchema, DetailIcoTempOwner, ListIcoTempOwnerSchema, ListIcoTempOwner, UpdateStatusApproveIcoTempSchema, UpdateStatusApproveIcoTemp, UpdateSwapTokenSchema, UpdateSwapToken, UpdatePublishIcoSchema, UpdatePublishIco };

@@ -1,0 +1,1 @@
+export const STATUS_VERIFY = ["Approve", "Reject", "Pending", "Null", "SomeoneAlreadyClaimed"]

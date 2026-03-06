@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const ApproveIcoTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ApproveIcoTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ActiveIcoTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ActiveIcoTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailIcoTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailIcoTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListIcoTempSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListIcoTemp: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateTimeSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateTime: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ApproveIcoTempSchema, ApproveIcoTemp, ActiveIcoTempSchema, ActiveIcoTemp, DetailIcoTempSchema, DetailIcoTemp, ListIcoTempSchema, ListIcoTemp, UpdateTimeSchema, UpdateTime };

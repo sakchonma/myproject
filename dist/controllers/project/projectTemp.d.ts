@@ -1,0 +1,16 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SendCodeEmailSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const SendCodeEmailJudges: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetListByIdCoinMarketCap: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListProjectFromSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListProjectFrom: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ApproveProjectFromSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ApproveProjectFrom: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateProjectSchema, CreateProject, UpdateProjectSchema, UpdateProject, DetailProject, ListProjectSchema, ListProject, SendCodeEmailSchema, SendCodeEmailJudges, GetListByIdCoinMarketCap, ListProjectFromSchema, ListProjectFrom, ApproveProjectFromSchema, ApproveProjectFrom };

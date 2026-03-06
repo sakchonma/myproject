@@ -1,0 +1,18 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListMarketPlaceHistorySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceHistory: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListEventMarketPlaceHistorySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListEventMarketPlaceHistory: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListOwnerMarketPlaceHistorySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListOwnerMarketPlaceHistory: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceHistoryBuyAndSellSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceHistoryBuyAndSell: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceHistoryItemTransferSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceHistoryItemTransfer: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceHistoryBuySchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceHistoryBuy: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceHistorySellSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceHistorySell: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMarketPlaceHistoryOfferSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMarketPlaceHistoryOffer: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListMarketPlaceHistorySchema, ListMarketPlaceHistory, ListEventMarketPlaceHistorySchema, ListEventMarketPlaceHistory, ListOwnerMarketPlaceHistorySchema, ListOwnerMarketPlaceHistory, ListMarketPlaceHistoryBuyAndSellSchema, ListMarketPlaceHistoryBuyAndSell, ListMarketPlaceHistoryItemTransferSchema, ListMarketPlaceHistoryItemTransfer, ListMarketPlaceHistoryBuySchema, ListMarketPlaceHistoryBuy, ListMarketPlaceHistorySellSchema, ListMarketPlaceHistorySell, ListMarketPlaceHistoryOfferSchema, ListMarketPlaceHistoryOffer };

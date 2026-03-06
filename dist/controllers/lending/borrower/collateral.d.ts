@@ -1,0 +1,14 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateCollateralSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdatePublishCollateralSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdatePublishCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListCollateralSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateCollateralSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListActiveCollateralSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListActiveCollateral: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateCollateralSchema, CreateCollateral, UpdatePublishCollateralSchema, UpdatePublishCollateral, ListCollateralSchema, ListCollateral, UpdateCollateralSchema, UpdateCollateral, DeleteCollateral, DetailCollateral, ListActiveCollateralSchema, ListActiveCollateral };

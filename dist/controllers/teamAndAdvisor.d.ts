@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateTeamAndAdvisorSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateTeamAndAdvisor: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateTeamAndAdvisorSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateTeamAndAdvisor: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListTeamAndAdvisorSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListTeamAndAdvisor: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteTeamAndAdvisorSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteTeamAndAdvisor: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateTeamAndAdvisorSchema, CreateTeamAndAdvisor, UpdateTeamAndAdvisorSchema, UpdateTeamAndAdvisor, ListTeamAndAdvisorSchema, ListTeamAndAdvisor, DeleteTeamAndAdvisorSchema, DeleteTeamAndAdvisor };
