@@ -1,0 +1,15 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListVotingContestSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListVotingContest: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailVotingContest: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const PullProjectVotingContestSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const PullProjectVotingContest: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateVotingContestSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateVotingContest: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const VotingContestSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const VotingContest: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CreateVotingContestByDateSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateVotingContestByDate: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CreateVotingContestPackageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateVotingContestPackage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListVotingContestSchema, ListVotingContest, DetailVotingContest, PullProjectVotingContestSchema, PullProjectVotingContest, UpdateVotingContest, UpdateVotingContestSchema, VotingContest, VotingContestSchema, CreateVotingContestByDate, CreateVotingContestByDateSchema, CreateVotingContestPackageSchema, CreateVotingContestPackage };

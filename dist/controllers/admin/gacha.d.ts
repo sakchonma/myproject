@@ -1,0 +1,16 @@
+import { NextFunction, Request, Response } from "express";
+declare const UpdateCreationFeesSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateCreationFees: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateItemFeesSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateItemFees: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const WithdrawFee: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetGachaponFees: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CreatePriceFeesPercentageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreatePriceFeesPercentage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdatePriceFeesPercentageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdatePriceFeesPercentage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListGachaponFeesSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListGachaponFees: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateActivePriceFeesPercentageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateActivePriceFeesPercentage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { UpdateCreationFeesSchema, UpdateCreationFees, UpdateItemFeesSchema, UpdateItemFees, UpdatePriceFeesPercentageSchema, UpdatePriceFeesPercentage, WithdrawFee, GetGachaponFees, CreatePriceFeesPercentageSchema, CreatePriceFeesPercentage, UpdateActivePriceFeesPercentage, UpdateActivePriceFeesPercentageSchema, ListGachaponFeesSchema, ListGachaponFees };

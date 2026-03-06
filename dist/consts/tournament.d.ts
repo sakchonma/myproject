@@ -1,0 +1,10 @@
+export declare const TYPE_GAME: string[];
+export declare const TYPE_REGISTER: string[];
+export declare const SORTLISTTYPE: string[];
+export declare const FEE_TOURNAMENT = 7;
+export declare const BET_FEE_TOURNAMENT = 10;
+export declare const CONTRACT_TOURNAMENT = "TournamentServiceV2";
+export declare const CONTRACT_BETTING = "BettingV3";
+export declare const REWARD_TOKEN_ADDRESS = "0x31BC28508d926b56aa6158a1A485609A52289742";
+export declare const REWARD_TOKEN_SYMBOL = "UPOT";
+export declare const NAME_TOURNAMENT = "tournament";

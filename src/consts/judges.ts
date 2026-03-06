@@ -1,0 +1,3 @@
+export const JUDGESPROFILE_CONFIG = {
+  PAGE_LIMIT: 15,
+}

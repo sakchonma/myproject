@@ -1,0 +1,15 @@
+export declare const checkTypeSocial: (data: any) => Promise<boolean>;
+export declare const checkTags: (data?: Array<String>) => Promise<boolean>;
+export declare const checkOnChain: (onChain: String) => Promise<boolean>;
+export declare const checkApprove: (status: String) => Promise<boolean>;
+export declare const checkExchange: (exhange: any) => Promise<boolean>;
+export declare const checkPosition: (position: any) => Promise<boolean>;
+export declare const checkPositionAdmin: (position: any) => Promise<boolean>;
+export declare const checkSortList: (sortList: String) => Promise<boolean>;
+export declare const checkStatusProject: (statusProject: String) => Promise<boolean>;
+export declare const setRoadmap: (data?: any) => Promise<any[]>;
+export declare const setProject: (data?: any) => Promise<any[]>;
+export declare const setPartner: (data?: any) => Promise<any[]>;
+export declare const setArticle: (data?: any) => Promise<any[]>;
+export declare const setTeamAndAdvisor: (data?: any) => Promise<any[]>;
+export declare const checkValidateFormat: (icon: string, headerImg: string, thumbnail: string, verifyOwnerProject: string) => Promise<void>;

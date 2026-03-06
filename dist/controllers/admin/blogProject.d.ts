@@ -1,0 +1,11 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateBlogProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateBlogProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateBlogProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateBlogProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteBlogProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteBlogProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListBlogProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListBlogProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailBlogProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateBlogProjectSchema, CreateBlogProject, UpdateBlogProjectSchema, UpdateBlogProject, DeleteBlogProjectSchema, DeleteBlogProject, ListBlogProjectSchema, ListBlogProject, DetailBlogProject };

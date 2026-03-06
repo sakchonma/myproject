@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateConditionSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateCondition: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateConditionSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateCondition: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteCondition: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListConditionSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListCondition: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailCondition: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdatePublishConditionSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdatePublishCondition: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateConditionSchema, CreateCondition, UpdateConditionSchema, UpdateCondition, DeleteCondition, ListConditionSchema, ListCondition, DetailCondition, UpdatePublishConditionSchema, UpdatePublishCondition };

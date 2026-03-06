@@ -1,0 +1,18 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListAllStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListAllStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListMyStakingSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListMyStaking: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DepositStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DepositStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailMyStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailMyStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const WithdrawMyStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const WithdrawMyStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListStakedByProjectSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListStakedByProject: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListStakedSchema, ListStaked, DetailStakedSchema, DetailStaked, ListAllStakedSchema, ListAllStaked, ListMyStakingSchema, ListMyStaking, DepositStakedSchema, DepositStaked, DetailMyStakedSchema, DetailMyStaked, WithdrawMyStakedSchema, WithdrawMyStaked, ListStakedByProjectSchema, ListStakedByProject };

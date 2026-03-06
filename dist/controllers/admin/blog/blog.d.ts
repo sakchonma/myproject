@@ -1,0 +1,11 @@
+import { NextFunction, Request, Response } from "express";
+declare const ListReportBlogSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListReportBlog: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const EventBlogToContract: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateDonateFeeRateSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateDonateFeeRate: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdatePayFeeRateSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdatePayFeeRate: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetDonateFeeRate: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetPayFeeRate: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ListReportBlogSchema, ListReportBlog, EventBlogToContract, UpdateDonateFeeRateSchema, UpdateDonateFeeRate, UpdatePayFeeRateSchema, UpdatePayFeeRate, GetDonateFeeRate, GetPayFeeRate };

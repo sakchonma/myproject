@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateNegotiationSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateNegotiation: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const AcceptOfferNegotiationSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const AcceptOfferNegotiation: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const RejectOfferNegotiationSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const RejectOfferNegotiation: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListNegotiationSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListNegotiation: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateNegotiationSchema, CreateNegotiation, AcceptOfferNegotiationSchema, AcceptOfferNegotiation, RejectOfferNegotiationSchema, RejectOfferNegotiation, ListNegotiationSchema, ListNegotiation };

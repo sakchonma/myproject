@@ -1,0 +1,23 @@
+export declare const GLOBAL_MESSAGES: {
+    TRY_AGAIN: string;
+    REFRESH_PAGE: string;
+    DENIED: string;
+    REQUIRED_TOKEN: string;
+    UNAUTHORIZED: string;
+    TOKEN_REVOKED: string;
+    UNKNOWN: string;
+    CREATE_MESSAGE_SUCCESS: string;
+    RANDOM_MESSAGE_SUCCESS: string;
+    CLEARED_MESSAGE: string;
+    REQUEST_ID: string;
+    REQUEST_MESSAGE: string;
+    REQUEST_ADDRESS: string;
+    REQUEST_ADDRESS_ROOM_ID: string;
+    REQUEST_ROOM_ID_PAGE: string;
+    PARAMS_INVALID: string;
+    REQUEST_PUBLIC_ROOM_ID: string;
+    REQUEST_PUBLIC_ROOM_ID_MSG: string;
+    REQUEST_ROOM_ID: string;
+    INVALID_ADDRESS: string;
+    FAIL_MESSAGE: string;
+};

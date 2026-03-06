@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreatePartnerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreatePartner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdatePartnerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdatePartner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListPartnerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListPartner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeletePartnerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeletePartner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreatePartnerSchema, CreatePartner, UpdatePartnerSchema, UpdatePartner, ListPartnerSchema, ListPartner, DeletePartnerSchema, DeletePartner };

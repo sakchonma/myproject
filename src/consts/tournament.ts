@@ -1,0 +1,10 @@
+export const TYPE_GAME = ["SingleElimination", "SingleElimination3rd", "PointsScored", "FreeForAll", "LeaderBoard"]
+export const TYPE_REGISTER = ["SignUpWeb", "LinkForSignUp"]
+export const SORTLISTTYPE = ["createdAt", "typeGame", "nameGame", "nameInGame", "city", "countryCode", "countryName"]
+export const FEE_TOURNAMENT = 7
+export const BET_FEE_TOURNAMENT = 10
+export const CONTRACT_TOURNAMENT = "TournamentServiceV2"
+export const CONTRACT_BETTING = "BettingV3"
+export const REWARD_TOKEN_ADDRESS = "0x31BC28508d926b56aa6158a1A485609A52289742"
+export const REWARD_TOKEN_SYMBOL = "UPOT"
+export const NAME_TOURNAMENT = "tournament"

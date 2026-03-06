@@ -1,0 +1,12 @@
+declare const approveBlogCreate: (_blogId: string, _blogOwnerAddress: string) => Promise<unknown>;
+declare const batchCreateEvent: (eventList: any) => Promise<unknown>;
+declare const batchClaimBlogOwnerEventReward: (_userAddress: string, _eventIdList: Array<any>) => Promise<unknown>;
+declare const batchClaimBlogEventReward: (_blogId: string, _eventIdList: Array<any>) => Promise<unknown>;
+declare const claimBlogDonation: (_blogId: string, _claimAmount: number, _fee: number) => Promise<unknown>;
+declare const getUserBlogPaidStatusList: (_userAddress: string, _blogIdList: Array<any>) => Promise<unknown>;
+declare const getBlogInfo: (_blogId: string) => Promise<unknown>;
+declare const setDonateFeeRate: (_donateFeeRate: number) => Promise<unknown>;
+declare const setPayFeeRate: (_payFeeRate: number) => Promise<unknown>;
+declare const getDonateFeeRate: () => Promise<unknown>;
+declare const getPayFeeRate: () => Promise<unknown>;
+export { approveBlogCreate, batchCreateEvent, batchClaimBlogOwnerEventReward, batchClaimBlogEventReward, claimBlogDonation, getUserBlogPaidStatusList, getBlogInfo, setDonateFeeRate, setPayFeeRate, getDonateFeeRate, getPayFeeRate };

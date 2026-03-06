@@ -1,0 +1,10 @@
+import { IProjectEvent } from "../types/projectTemp";
+import { IBlogEvent } from "../types/blogTemp";
+export declare const loggerErrorApi: (res: any, status: any, error: any) => void;
+export declare const loggerErrorEmail: (status: any, error: any) => void;
+export declare const loggerErrorService: (error: any, meta: any) => void;
+export declare const loggerInfoService: (text: any, meta: any) => void;
+export declare const loggerInfoServiceNoDiscord: (text: any, meta: any) => void;
+export declare const loggerHistoryProduct: (data: IProjectEvent) => Promise<void>;
+export declare const loggerHistoryBlog: (data: IBlogEvent) => Promise<void>;
+export declare const loggerWorkerService: (error: any, meta: any) => void;

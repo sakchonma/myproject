@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateServiceChargeSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateServiceCharge: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateServiceChargeSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateServiceCharge: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateActiveServiceChargeSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateActiveServiceCharge: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListServiceChargeSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListServiceCharge: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateServiceCharge, CreateServiceChargeSchema, UpdateServiceCharge, UpdateServiceChargeSchema, UpdateActiveServiceCharge, UpdateActiveServiceChargeSchema, ListServiceChargeSchema, ListServiceCharge };

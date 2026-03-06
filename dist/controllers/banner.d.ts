@@ -1,0 +1,16 @@
+import { NextFunction, Request, Response } from "express";
+declare const ProjectListBannerFooter: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetProjectBannerHeader: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CreateOwnderBannerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateOwnderBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateOwnderBannerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateOwnderBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListBannerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteBannerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListBannerByOwnerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListBannerByOwner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const CountBannerList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const BannerTournament: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { GetProjectBannerHeader, ProjectListBannerFooter, CreateOwnderBannerSchema, CreateOwnderBanner, UpdateOwnderBannerSchema, UpdateOwnderBanner, ListBannerSchema, ListBanner, DeleteBannerSchema, DeleteBanner, CountBannerList, ListBannerByOwnerSchema, ListBannerByOwner, BannerTournament };

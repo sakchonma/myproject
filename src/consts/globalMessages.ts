@@ -1,0 +1,23 @@
+export const GLOBAL_MESSAGES = {
+  TRY_AGAIN: "Please try again later",
+  REFRESH_PAGE: "Please refresh page",
+  DENIED: "Access denied",
+  REQUIRED_TOKEN: "Token is required",
+  UNAUTHORIZED: "Unauthorized",
+  TOKEN_REVOKED: "Token revoked",
+  UNKNOWN: "Unknown",
+  CREATE_MESSAGE_SUCCESS: "The message create successful",
+  RANDOM_MESSAGE_SUCCESS: "The message random successful",
+  CLEARED_MESSAGE: "The message has been cleared",
+  REQUEST_ID: "Request should have id",
+  REQUEST_MESSAGE: "Request should have message",
+  REQUEST_ADDRESS: "Request should have public address",
+  REQUEST_ADDRESS_ROOM_ID: "Request should have public room id and address",
+  REQUEST_ROOM_ID_PAGE: "Request should have public room id and page",
+  PARAMS_INVALID: "The params of the page is invalid",
+  REQUEST_PUBLIC_ROOM_ID: "Request should have public room id",
+  REQUEST_PUBLIC_ROOM_ID_MSG: "Request should have public room id and message",
+  REQUEST_ROOM_ID: "Request should have room id",
+  INVALID_ADDRESS: "The address has been invalid",
+  FAIL_MESSAGE: "Message sending fail"
+}

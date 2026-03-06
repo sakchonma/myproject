@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateInvestorEventSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateInvestorEvent: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateInvestorEventSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateInvestorEvent: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListInvestorEventSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListInvestorEvent: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailInvestorEventSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailInvestorEvent: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateInvestorEventSchema, CreateInvestorEvent, UpdateInvestorEventSchema, UpdateInvestorEvent, ListInvestorEventSchema, ListInvestorEvent, DetailInvestorEventSchema, DetailInvestorEvent, };

@@ -1,0 +1,17 @@
+import { NextFunction, Request, Response } from "express";
+declare const ProjectBannerCreateSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ProjectBannerSwapSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ProjectBannerListAdminSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ProjectBannerDeleteSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ProjectAdminCreateBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ProjectAdminSwapBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ProjectListBannerAdmin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ProjectBannerDeleteAdmin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ProjectUpdateBannerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ProjectUpdateBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ProjectUpdateBannerStatusSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ProjectUpdateBannerStatus: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ApproveBannerSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ApproveBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ProjectAdminSwapListBanner: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { ProjectBannerCreateSchema, ProjectAdminCreateBanner, ProjectBannerSwapSchema, ProjectAdminSwapBanner, ProjectBannerListAdminSchema, ProjectListBannerAdmin, ProjectBannerDeleteSchema, ProjectBannerDeleteAdmin, ProjectUpdateBannerSchema, ProjectUpdateBanner, ProjectUpdateBannerStatusSchema, ProjectUpdateBannerStatus, ApproveBannerSchema, ApproveBanner, ProjectAdminSwapListBanner, };

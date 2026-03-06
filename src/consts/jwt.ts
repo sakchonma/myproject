@@ -1,0 +1,5 @@
+export const JWT_CONFIG = {
+  ALGORITHM: "HS256",
+  EXPIRE: 7,
+  REFRESH_EXPIRE: "15m"
+}

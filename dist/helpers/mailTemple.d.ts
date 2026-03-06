@@ -1,0 +1,13 @@
+declare const sendMailCodeToUser: (email: string, code: string) => Promise<void>;
+declare const sendMailCodeToJudges: (email: string, code: string) => Promise<void>;
+declare const sendMailApprove: (event: string, email: string, text: string) => Promise<void>;
+declare const sendMailReject: (event: string, email: string, text: string) => Promise<void>;
+declare const sendMailCodeToVerifyProject: (email: string, code: string) => Promise<void>;
+declare const sendMailClaimToOwner: (email: string, hash: string, nameProject: string, projectId: string) => Promise<void>;
+declare const sendMailClaimToOwnerApprove: (email: string, nameProject: string) => Promise<void>;
+declare const sendMailToInvestor: (email: string, key: string, projectName: string) => Promise<void>;
+declare const sendMailVerifyClaimProject: (userName: string, projectName: string, email: string, code: string) => Promise<void>;
+declare const sendMailCodeOpenApi: (email: string, code: string) => Promise<void>;
+declare const sendMailVerifyCodeRegenerateOpenApi: (email: string, code: string) => Promise<void>;
+declare const sendMailApproveBlogTemp: (event: string, email: string, text: string) => Promise<void>;
+export { sendMailCodeToUser, sendMailCodeToJudges, sendMailApprove, sendMailReject, sendMailCodeToVerifyProject, sendMailClaimToOwner, sendMailClaimToOwnerApprove, sendMailToInvestor, sendMailVerifyClaimProject, sendMailCodeOpenApi, sendMailVerifyCodeRegenerateOpenApi, sendMailApproveBlogTemp };

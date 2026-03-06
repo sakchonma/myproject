@@ -1,0 +1,1 @@
+{"version":3,"file":"package.js","sourceRoot":"","sources":["../../src/routes/package.ts"],"names":[],"mappings":";;;;;AAAA,sDAA6B;AAC7B,yEAAgD;AAChD,oDAI+B;AAE/B,MAAM,MAAM,GAAG,iBAAO,CAAC,MAAM,EAAE,CAAA;AAC/B,MAAM,CAAC,GAAG,CAAC,OAAO,EAAE,oBAAU,CAAC,CAAA;AAC/B,MAAM,CAAC,IAAI,CAAC,aAAa,EAAE,IAAA,mBAAS,GAAE,EAAE,+BAAqB,EAAE,yBAAe,CAAC,CAAA;AAE/E,kBAAe,MAAM,CAAA"}

@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const TournamentDetailSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const TournamentDetail: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListParticipantSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListParticipant: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteParticipantSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteParticipant: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ConfirmParticipantSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ConfirmParticipant: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SetScoreFreeForAllSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const SetScoreFreeForAll: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { TournamentDetailSchema, TournamentDetail, ListParticipantSchema, ListParticipant, DeleteParticipantSchema, DeleteParticipant, ConfirmParticipantSchema, ConfirmParticipant, SetScoreFreeForAllSchema, SetScoreFreeForAll };

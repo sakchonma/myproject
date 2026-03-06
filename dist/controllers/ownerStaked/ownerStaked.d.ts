@@ -1,0 +1,15 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DetailStakedSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DetailStaked: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SetPoolRewardSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const SetPoolReward: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SetWithdrawSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const SetWithdraw: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetFees: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateStakedSchema, CreateStaked, UpdateStakedSchema, UpdateStaked, ListStakedSchema, ListStaked, DetailStakedSchema, DetailStaked, SetPoolRewardSchema, SetPoolReward, SetWithdrawSchema, SetWithdraw, GetFees };

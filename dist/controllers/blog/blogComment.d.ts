@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateBlogCommentSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateBlogComment: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListBlogCommentSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListBlogComment: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const LikeBlogCommentSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const LikeBlogComment: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DislikeBlogCommentSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DislikeBlogComment: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ReportBlogCommentSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ReportBlogComment: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateBlogCommentSchema, CreateBlogComment, ListBlogCommentSchema, ListBlogComment, LikeBlogCommentSchema, LikeBlogComment, DislikeBlogCommentSchema, DislikeBlogComment, ReportBlogCommentSchema, ReportBlogComment };

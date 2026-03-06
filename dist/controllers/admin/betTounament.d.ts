@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateBetTourSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateBetTour: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateBetTourSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateBetTour: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListBetTourSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListBetTour: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const SetTeamWinSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const SetTeamWin: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateStatusBetTournamentSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateStatusBetTournament: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateBetTourSchema, CreateBetTour, UpdateBetTourSchema, UpdateBetTour, ListBetTourSchema, ListBetTour, SetTeamWinSchema, SetTeamWin, UpdateStatusBetTournamentSchema, UpdateStatusBetTournament };

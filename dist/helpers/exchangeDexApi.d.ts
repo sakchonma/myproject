@@ -1,0 +1,56 @@
+export declare const getCurrentPriceAPIPancakeSwapApi: (symbol: String, tradingPair: String) => Promise<boolean | {
+    symbol: string;
+    buy: any;
+    sell: string;
+    changeRate: string;
+    changePrice: string;
+    high: any;
+    low: any;
+    vol: any;
+    volValue: any;
+    last: any;
+    exchangeImg: string;
+    time: number;
+} | {
+    exchangeImg: string;
+    symbol: string;
+    buy?: undefined;
+    sell?: undefined;
+    changeRate?: undefined;
+    changePrice?: undefined;
+    high?: undefined;
+    low?: undefined;
+    vol?: undefined;
+    volValue?: undefined;
+    last?: undefined;
+    time?: undefined;
+}>;
+export declare const getCurrentPriceAPIPancakeSwap: (symbol: String, tradingPair: String) => Promise<any>;
+export declare const getCurrentPriceAPIQuickSwapApi: (symbol: String, tradingPair: String) => Promise<boolean | {
+    symbol: string;
+    buy: any;
+    sell: string;
+    changeRate: string;
+    changePrice: string;
+    high: any;
+    low: any;
+    vol: any;
+    volValue: any;
+    last: any;
+    exchangeImg: string;
+    time: number;
+} | {
+    symbol: string;
+    exchangeImg: string;
+    buy?: undefined;
+    sell?: undefined;
+    changeRate?: undefined;
+    changePrice?: undefined;
+    high?: undefined;
+    low?: undefined;
+    vol?: undefined;
+    volValue?: undefined;
+    last?: undefined;
+    time?: undefined;
+}>;
+export declare const getCurrentPriceAPIQuickSwap: (symbol: String, tradingPair: String) => Promise<any>;

@@ -1,0 +1,17 @@
+export declare const getCreateAgreementEvent: () => Promise<any>;
+export declare const calculateInterest: (loanPrincipal: string, apr: number) => Promise<string>;
+export declare const getAcceptAgreementEvent: () => Promise<any>;
+export declare const getCancelAgreementEvent: () => Promise<any>;
+export declare const getRejectAgreementEvent: () => Promise<any>;
+export declare const getPayInterestEvent: () => Promise<any>;
+export declare const getFullRepaymentEvent: () => Promise<any>;
+export declare const getForecloseEvent: () => Promise<any>;
+export declare const fetchListCollateral: () => Promise<any[]>;
+export declare const listCollateralRedis: () => Promise<any[]>;
+export declare const filterAmount: (loanPrincipal: any, minLoanAmount: any, maxLoanAmount: any) => boolean;
+export declare const listConditionRedis: () => Promise<any[]>;
+export declare const isMinInRange: (minAmount: any, minLoanAmount: any) => boolean;
+export declare const isMaxInRange: (maxAmount: any, maxLoanAmount: any) => boolean;
+export declare const filterConditionAmount: (minAmount: any, maxAmount: any, minLoanAmount: any, maxLoanAmount: any) => boolean;
+export declare const isValidHistoryEvent: (eventId: string) => Promise<boolean>;
+export declare const isValidHistoryPaymentEvent: (eventId: string) => Promise<boolean>;

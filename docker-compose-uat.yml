@@ -1,0 +1,17 @@
+services:
+  app:
+    container_name: api_uat
+    image: buaykosdesign/upo-api:uat
+    restart: always
+    build: .
+    ports:
+      - 8081:8081
+
+  redis:
+    container_name: redis
+    image: redis:latest
+    ports:
+      - "6379:6379"
+    volumes:
+      - "./data:/data"
+    command: ["redis-server", "--bind", "redis", "--port", "6379"]

@@ -1,0 +1,10 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreateRoadMapSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreateRoadmap: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateRoadMapSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateRoadmap: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const ListRoadmapSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const ListRoadmap: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeleteRoadmapSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeleteRoadmap: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreateRoadMapSchema, CreateRoadmap, UpdateRoadMapSchema, UpdateRoadmap, ListRoadmapSchema, ListRoadmap, DeleteRoadmapSchema, DeleteRoadmap };

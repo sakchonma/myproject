@@ -1,0 +1,12 @@
+import { NextFunction, Request, Response } from "express";
+declare const CreatePackageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const CreatePackage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdatePackageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdatePackage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const DeletePackageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const DeletePackage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const GetPackageListSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const GetPackageList: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+declare const UpdateStatusPackageSchema: (req: Request, res: Response, next: NextFunction) => void;
+declare const UpdateStatusPackage: (req: Request, res: Response, next: NextFunction) => Promise<void>;
+export { CreatePackageSchema, CreatePackage, UpdatePackageSchema, UpdatePackage, DeletePackageSchema, DeletePackage, GetPackageList, UpdateStatusPackageSchema, UpdateStatusPackage, GetPackageListSchema };
